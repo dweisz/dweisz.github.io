@@ -3,6 +3,10 @@
 # Each entry needs: date, headline
 # Optional: link (URL) — the headline becomes a clickable link
 - date: 2026
+  headline: "UVEX, the satellite Berkeley scientists are building to map the entire UV sky, featured by UC Berkeley News"
+  link: "https://news.berkeley.edu/2026/12/02/this-groundbreaking-satellite-aims-to-map-the-entire-uv-sky-berkeley-scientists-are-building-it/"
+
+- date: 2026
   headline: "Berkeley's management of UVEX leans on decades of ultraviolet expertise at the Space Sciences Lab"
   link: "https://www.ssl.berkeley.edu/berkeleys-management-of-uvex-mission-leans-on-decades-of-ultraviolet-expertise-at-ssl/"
 
